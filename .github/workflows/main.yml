@@ -1,0 +1,17 @@
+name: thử nghiệm đọc file README
+
+on:
+  push:
+    branches: ["main"]
+
+jobs:
+  thuc_hanh_doc_file:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Bước 1 - Xin chào
+        run: echo "Hello WRITTER"
+      - name: Bước 2 - Tải code
+        run: action/checkout@v6
+      - name: Bước 3 - Đọc file
+        run: cat README.md
