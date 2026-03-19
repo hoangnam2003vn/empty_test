@@ -12,6 +12,6 @@ jobs:
       - name: Bước 1 - Xin chào
         run: echo "Hello WRITTER"
       - name: Bước 2 - Tải code
-        run: action/checkout@v6
+        uses: action/checkout@v6
       - name: Bước 3 - Đọc file
         run: cat README.md
